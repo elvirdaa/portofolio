@@ -1,0 +1,1316 @@
+<!doctype html>
+<html lang="id" data-theme="light" data-accent="cobalt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Elvirda Adristi Putri Winandy — Portfolio</title>
+  <meta name="description" content="Portofolio resmi Elvirda Adristi Putri Winandy — Mahasiswa Teknik Informatika UNESA dengan minat pada Pengembangan Web dan Analisis Data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Cinematic Fast Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-brand mono">elvirda<span class="brand-accent">.dev</span></span>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Interactive Particle Canvas & Ambient Background -->
+  <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-3" aria-hidden="true"></div>
+  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+  <!-- Floating Pill Navbar -->
+  <header class="nav-wrap">
+    <nav class="navbar" aria-label="Navigasi Utama">
+      <a href="#beranda" class="brand" aria-label="Beranda Elvirda Adristi">
+        <span class="brand-badge" aria-hidden="true">E</span>
+        <span>elvirda<span class="brand-accent">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#stack" class="nav-link">Keahlian</a></li>
+        <li><a href="#proyek" class="nav-link">Proyek</a></li>
+        <li><a href="#prestasi" class="nav-link">Prestasi</a></li>
+        <li><a href="#sertifikat" class="nav-link">Sertifikat</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Ubah mode terang atau gelap" title="Ubah Mode Terang / Gelap">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-toggle" id="mobileToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- KINETIC 3D MOTION WALL HERO -->
+    <section id="beranda" class="studio-hero" aria-label="Beranda">
+      <canvas id="waveCanvas" class="wave-canvas" aria-hidden="true"></canvas>
+
+      <div class="container ed-hero-grid studio-inner">
+        <div class="ed-hero-left">
+          <p class="hero-eyebrow mono">TEKNIK INFORMATIKA UNESA '25 · SURABAYA</p>
+
+          <h1 class="ed-title studio-title">
+            <span class="line-mask"><span class="line-in">Elvirda Adristi</span></span>
+            <span class="line-mask"><span class="line-in delay-1"><em class="serif-italic">Putri Winandy</em></span></span>
+          </h1>
+
+          <p class="hero-desc">
+            Mahasiswa S1 Teknik Informatika <strong>Universitas Negeri Surabaya</strong> dengan fokus pada
+            <strong>pengembangan web</strong>, <strong>analisis data Python</strong>, dan inovasi berbasis AI.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#proyek" class="btn btn-ink magnetic-btn">
+              <span>Lihat Proyek</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#kontak" class="btn btn-secondary magnetic-btn">
+              <span>Hubungi Saya</span>
+            </a>
+          </div>
+
+          <div class="hero-meta-links">
+            <a href="https://github.com/elvirdaa" target="_blank" rel="noopener">GitHub ↗</a>
+            <span class="meta-dot">·</span>
+            <a href="https://www.linkedin.com/in/elvirda-adristi-putri-winandy-5218a7388/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <span class="meta-dot">·</span>
+            <button type="button" class="copy-email-btn meta-email-btn" data-email="elvirdaa@gmail.com">elvirdaa@gmail.com</button>
+          </div>
+        </div>
+
+        <!-- 3D Floating Dual-Column Infinite Motion Wall -->
+        <div class="ed-hero-right">
+          <div class="motion-wall-3d" aria-label="Galeri sorotan bergerak interaktif">
+            <!-- Column 1: Smoothly Glides UP -->
+            <div class="motion-col col-up">
+              <div class="motion-track">
+                <a href="#tentang" class="m-card m-card-photo">
+                  <img src="assets/elvirda-hero.jpg" alt="Elvirda Adristi memakai almamater UNESA">
+                  <div class="m-cap">
+                    <strong>Elvirda Adristi</strong>
+                    <span>UNESA • TI '25</span>
+                  </div>
+                </a>
+
+                <button type="button" class="m-card" data-cert-src="assets/sertifikat-pesona-2026.jpg" data-cert-title="Piagam Penghargaan Medali Emas — PESONA 2026 (Matematika, Predikat A+)">
+                  <div class="m-img"><img src="assets/sertifikat-pesona-2026.jpg" alt="Medali Emas PESONA 2026"></div>
+                  <div class="m-cap">
+                    <strong>Medali Emas PESONA</strong>
+                    <span>Matematika • Predikat A+</span>
+                  </div>
+                </button>
+
+                <a href="#proyek" class="m-card">
+                  <div class="m-mock mock-paw">PawMatch</div>
+                  <div class="m-cap">
+                    <strong>PawMatch</strong>
+                    <span>PHP • MySQL • OAuth</span>
+                  </div>
+                </a>
+
+                <button type="button" class="m-card" data-cert-src="assets/cert-myskill-data-query-2026.jpg" data-cert-title="MySkill — Python for Data Analysis: Data Query (Desember 2026)">
+                  <div class="m-img"><img src="assets/cert-myskill-data-query-2026.jpg" alt="MySkill Python Data Analysis"></div>
+                  <div class="m-cap">
+                    <strong>Python Data Analysis</strong>
+                    <span>MySkill • Data Query</span>
+                  </div>
+                </button>
+
+                <!-- Seamless loop duplicate -->
+                <a href="#tentang" class="m-card m-card-photo" aria-hidden="true" tabindex="-1">
+                  <img src="assets/elvirda-hero.jpg" alt="">
+                  <div class="m-cap">
+                    <strong>Elvirda Adristi</strong>
+                    <span>UNESA • TI '25</span>
+                  </div>
+                </a>
+
+                <button type="button" class="m-card" data-cert-src="assets/sertifikat-pesona-2026.jpg" data-cert-title="Piagam Penghargaan Medali Emas — PESONA 2026 (Matematika, Predikat A+)" tabindex="-1">
+                  <div class="m-img"><img src="assets/sertifikat-pesona-2026.jpg" alt=""></div>
+                  <div class="m-cap">
+                    <strong>Medali Emas PESONA</strong>
+                    <span>Matematika • Predikat A+</span>
+                  </div>
+                </button>
+
+                <a href="#proyek" class="m-card" tabindex="-1">
+                  <div class="m-mock mock-paw">PawMatch</div>
+                  <div class="m-cap">
+                    <strong>PawMatch</strong>
+                    <span>PHP • MySQL • OAuth</span>
+                  </div>
+                </a>
+
+                <button type="button" class="m-card" data-cert-src="assets/cert-myskill-data-query-2026.jpg" data-cert-title="MySkill — Python for Data Analysis: Data Query (Desember 2026)" tabindex="-1">
+                  <div class="m-img"><img src="assets/cert-myskill-data-query-2026.jpg" alt=""></div>
+                  <div class="m-cap">
+                    <strong>Python Data Analysis</strong>
+                    <span>MySkill • Data Query</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Column 2: Smoothly Glides DOWN -->
+            <div class="motion-col col-down">
+              <div class="motion-track">
+                <button type="button" class="m-card" data-cert-src="assets/cert-gemini-2026.jpg" data-cert-title="Pengajar Tersertifikasi Gemini — Google for Education (2026–2029)">
+                  <div class="m-img"><img src="assets/cert-gemini-2026.jpg" alt="Pengajar Tersertifikasi Gemini"></div>
+                  <div class="m-cap">
+                    <strong>Gemini Certified</strong>
+                    <span>Google for Education</span>
+                  </div>
+                </button>
+
+                <a href="#proyek" class="m-card">
+                  <div class="m-mock mock-clinic">Klinik Gigi DB</div>
+                  <div class="m-cap">
+                    <strong>Klinik Gigi DB</strong>
+                    <span>TypeScript • Basis Data</span>
+                  </div>
+                </a>
+
+                <button type="button" class="m-card" data-cert-src="assets/cert-kopmen-2026.jpg" data-cert-title="Piagam Peringkat 2 Mahasiswa Berprestasi — KOPMEN PRIMPOLRES Madiun (2026)">
+                  <div class="m-img m-img-contain"><img src="assets/cert-kopmen-2026.jpg" alt="Peringkat 2 Mahasiswa Berprestasi"></div>
+                  <div class="m-cap">
+                    <strong>Mawapres PT</strong>
+                    <span>KOPMEN Madiun 2026</span>
+                  </div>
+                </button>
+
+                <a href="#proyek" class="m-card">
+                  <div class="m-mock mock-flappy">Flappy Bird</div>
+                  <div class="m-cap">
+                    <strong>Flappy Bird PBO</strong>
+                    <span>Python OOP Game</span>
+                  </div>
+                </a>
+
+                <!-- Seamless loop duplicate -->
+                <button type="button" class="m-card" data-cert-src="assets/cert-gemini-2026.jpg" data-cert-title="Pengajar Tersertifikasi Gemini — Google for Education (2026–2029)" tabindex="-1">
+                  <div class="m-img"><img src="assets/cert-gemini-2026.jpg" alt=""></div>
+                  <div class="m-cap">
+                    <strong>Gemini Certified</strong>
+                    <span>Google for Education</span>
+                  </div>
+                </button>
+
+                <a href="#proyek" class="m-card" tabindex="-1">
+                  <div class="m-mock mock-clinic">Klinik Gigi DB</div>
+                  <div class="m-cap">
+                    <strong>Klinik Gigi DB</strong>
+                    <span>TypeScript • Basis Data</span>
+                  </div>
+                </a>
+
+                <button type="button" class="m-card" data-cert-src="assets/cert-kopmen-2026.jpg" data-cert-title="Piagam Peringkat 2 Mahasiswa Berprestasi — KOPMEN PRIMPOLRES Madiun (2026)" tabindex="-1">
+                  <div class="m-img m-img-contain"><img src="assets/cert-kopmen-2026.jpg" alt=""></div>
+                  <div class="m-cap">
+                    <strong>Mawapres PT</strong>
+                    <span>KOPMEN Madiun 2026</span>
+                  </div>
+                </button>
+
+                <a href="#proyek" class="m-card" tabindex="-1">
+                  <div class="m-mock mock-flappy">Flappy Bird</div>
+                  <div class="m-cap">
+                    <strong>Flappy Bird PBO</strong>
+                    <span>Python OOP Game</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean Minimal Marquee Strip -->
+    <div class="marquee-wrap marquee-clean" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-items">
+          <span>WEB DEVELOPMENT</span><span class="sep">·</span>
+          <span>PYTHON DATA ANALYSIS</span><span class="sep">·</span>
+          <span>TYPESCRIPT</span><span class="sep">·</span>
+          <span>PHP &amp; MYSQL</span><span class="sep">·</span>
+          <span>GOOGLE GEMINI CERTIFIED</span><span class="sep">·</span>
+          <span>MEDALI EMAS MATEMATIKA</span><span class="sep">·</span>
+          <span>UNESA TI '25</span><span class="sep">·</span>
+        </div>
+        <div class="marquee-items">
+          <span>WEB DEVELOPMENT</span><span class="sep">·</span>
+          <span>PYTHON DATA ANALYSIS</span><span class="sep">·</span>
+          <span>TYPESCRIPT</span><span class="sep">·</span>
+          <span>PHP &amp; MYSQL</span><span class="sep">·</span>
+          <span>GOOGLE GEMINI CERTIFIED</span><span class="sep">·</span>
+          <span>MEDALI EMAS MATEMATIKA</span><span class="sep">·</span>
+          <span>UNESA TI '25</span><span class="sep">·</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TENTANG SAYA (BENTO GRID) -->
+    <section id="tentang" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label mono">TENTANG SAYA</span>
+          <h2 class="section-title">Mengenal lebih dekat</h2>
+          <p class="section-sub">Perpaduan disiplin akademik, semangat olahraga, dan eksplorasi teknologi web &amp; data.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Bio Card -->
+          <article class="bento-card bento-bio spotlight-card reveal">
+            <div class="bio-inner">
+              <div class="bio-photo-wrap">
+                <img src="assets/elvirda-about.jpg" alt="Pas foto Elvirda Adristi" class="bio-photo">
+              </div>
+              <div class="bio-text">
+                <span class="chip">Mahasiswa Aktif • UNESA</span>
+                <h3>Elvirda Adristi Putri Winandy</h3>
+                <p>
+                  Saya mahasiswa angkatan 2025 di Universitas Negeri Surabaya. Aktif di kegiatan akademik dan olahraga,
+                  terbiasa bekerja dalam tim, disiplin, dan cepat beradaptasi dengan tantangan baru.
+                </p>
+                <p>
+                  Di luar perkuliahan, saya senang menjaga energi dengan bermain voli dan berlari, memperluas wawasan
+                  lewat buku teknologi &amp; sains, serta mengeksplorasi desain grafis sederhana.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Quick Stats Bento -->
+          <div class="bento-card bento-stats spotlight-card reveal">
+            <div class="stat-item">
+              <span class="stat-num gradient-text count-up" data-target="2025">2025</span>
+              <span class="stat-label">Angkatan TI UNESA</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num gradient-text count-up" data-target="9" data-suffix="+">9+</span>
+              <span class="stat-label">Prestasi Akademik &amp; Voli</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num gradient-text count-up" data-target="6" data-suffix="+">6+</span>
+              <span class="stat-label">Proyek GitHub</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num gradient-text count-up" data-target="18">18</span>
+              <span class="stat-label">Sertifikat &amp; Piagam</span>
+            </div>
+          </div>
+
+          <!-- Interactive Mini Terminal -->
+          <article class="bento-card bento-terminal spotlight-card reveal">
+            <div class="terminal-bar">
+              <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="mono terminal-title">elvirda@unesa: ~/portfolio</span>
+              <span class="mono terminal-hint">interactive</span>
+            </div>
+            <div class="terminal-output mono" id="terminalOutput">
+              <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
+              <div class="t-res">Elvirda Adristi Putri Winandy — Teknik Informatika UNESA '25</div>
+              <div class="t-res muted">Klik perintah di bawah untuk menjelajah cepat:</div>
+            </div>
+            <div class="terminal-cmds" role="group" aria-label="Perintah terminal cepat">
+              <button type="button" class="term-btn mono" data-term-cmd="whoami">whoami</button>
+              <button type="button" class="term-btn mono" data-term-cmd="skills">skills</button>
+              <button type="button" class="term-btn mono" data-term-cmd="awards">awards</button>
+              <button type="button" class="term-btn mono" data-term-cmd="projects">projects</button>
+              <button type="button" class="term-btn mono" data-term-cmd="contact">contact</button>
+            </div>
+          </article>
+
+          <!-- Interests Card -->
+          <article class="bento-card bento-interests spotlight-card reveal">
+            <h3 class="card-heading">Minat &amp; Aktivitas</h3>
+            <div class="interest-list">
+              <div class="interest-item">
+                <div>
+                  <strong>Web Development</strong>
+                  <span>Membangun aplikasi web yang fungsional &amp; rapi</span>
+                </div>
+              </div>
+              <div class="interest-item">
+                <div>
+                  <strong>Analisis Data</strong>
+                  <span>Pengolahan data &amp; komputasi dasar dengan Python &amp; Octave</span>
+                </div>
+              </div>
+              <div class="interest-item">
+                <div>
+                  <strong>Bola Voli &amp; Lari</strong>
+                  <span>Anggota Biro Voli Informatika UNESA</span>
+                </div>
+              </div>
+              <div class="interest-item">
+                <div>
+                  <strong>Desain &amp; Sains</strong>
+                  <span>Desain grafis sederhana &amp; membaca buku teknologi</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Timeline / Perjalanan -->
+          <article class="bento-card bento-timeline spotlight-card reveal">
+            <h3 class="card-heading">Perjalanan Pendidikan</h3>
+            <ol class="timeline">
+              <li class="timeline-item current">
+                <span class="timeline-dot"></span>
+                <div class="timeline-body">
+                  <span class="timeline-year mono">2025 — Sekarang</span>
+                  <h4>Universitas Negeri Surabaya (UNESA)</h4>
+                  <p>S1 Teknik Informatika • Anggota Biro Voli Informatika</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-body">
+                  <span class="timeline-year mono">2022 — 2025</span>
+                  <h4>SMA Negeri 1 Madiun</h4>
+                  <p>Ekstrakurikuler Voli dan Bulu Tangkis • Perwakilan KSN Matematika</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-body">
+                  <span class="timeline-year mono">2019 — 2022</span>
+                  <h4>SMP Negeri 14 Madiun</h4>
+                  <p>Ekstrakurikuler Bola Voli</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-body">
+                  <span class="timeline-year mono">2015 — 2019</span>
+                  <h4>SD Al-Husna Madiun</h4>
+                  <p>Ekstrakurikuler Voli dan Bulu Tangkis</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK & KEAHLIAN -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label mono">TECH STACK &amp; KEAHLIAN</span>
+          <h2 class="section-title">Alat &amp; kompetensi utama</h2>
+          <p class="section-sub">Teknologi, perangkat lunak, dan keterampilan pendukung yang saya gunakan dalam belajar dan berkarya.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card spotlight-card reveal">
+            <div class="skill-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3>Pengembangan Web</h3>
+            <p>Membangun antarmuka responsif hingga sistem backend dinamis dengan autentikasi dan manajemen database.</p>
+            <div class="tag-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>TypeScript</span>
+              <span>Bootstrap</span>
+              <span>PHP (PDO)</span>
+            </div>
+          </article>
+
+          <article class="skill-card spotlight-card reveal">
+            <div class="skill-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14a9 3 0 0 0 18 0V5"></path><path d="M3 12a9 3 0 0 0 18 0"></path></svg>
+            </div>
+            <h3>Database &amp; Data</h3>
+            <p>Perancangan skema relasional, query terstruktur, serta pengolahan dan komputasi data dasar.</p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>MySQL</span>
+              <span>MariaDB</span>
+              <span>Octave</span>
+              <span>Pengolahan Data</span>
+            </div>
+          </article>
+
+          <article class="skill-card spotlight-card reveal">
+            <div class="skill-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+            </div>
+            <h3>Desain &amp; Produktivitas</h3>
+            <p>Membuat materi visual, presentasi terstruktur, dan dokumen kerja yang rapi dan komunikatif.</p>
+            <div class="tag-list">
+              <span>Canva</span>
+              <span>MS Word</span>
+              <span>MS Excel</span>
+              <span>PowerPoint</span>
+            </div>
+          </article>
+
+          <article class="skill-card spotlight-card reveal">
+            <div class="skill-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Soft Skills &amp; Bahasa</h3>
+            <p>Terlatih melalui organisasi kampus dan kompetisi olahraga beregu dengan komunikasi yang efektif.</p>
+            <div class="tag-list">
+              <span>Kerja Sama Tim</span>
+              <span>Komunikasi</span>
+              <span>Manajemen Waktu</span>
+              <span>Problem Solving</span>
+              <span>Bahasa Indonesia</span>
+              <span>Bahasa Inggris</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYEK UNGGULAN -->
+    <section id="proyek" class="section">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div>
+            <span class="section-label mono">PORTOFOLIO PROYEK</span>
+            <h2 class="section-title">Karya web pilihan</h2>
+            <p class="section-sub">Proyek nyata yang saya bangun untuk mengasah kemampuan frontend, backend, dan database.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter teknologi proyek">
+            <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+            <button type="button" class="filter-btn" data-filter="PHP">PHP</button>
+            <button type="button" class="filter-btn" data-filter="TypeScript">TypeScript</button>
+            <button type="button" class="filter-btn" data-filter="Python">Python</button>
+            <button type="button" class="filter-btn" data-filter="JavaScript">JavaScript</button>
+            <button type="button" class="filter-btn" data-filter="HTML">HTML</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: PawMatch -->
+          <article class="project-card spotlight-card reveal" data-tags="PHP MySQL Bootstrap JavaScript">
+            <div class="project-preview preview-pawmatch" aria-hidden="true">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url mono">pawmatch.app</span>
+              </div>
+              <div class="mock-canvas">
+                <div class="mock-header">
+                  <span class="mock-logo">PawMatch</span>
+                  <span class="mock-pill">Admin &amp; OTP</span>
+                </div>
+                <div class="mock-cards">
+                  <div class="mock-tile">
+                    <div class="mock-img-box"></div>
+                    <div class="mock-line w-70"></div>
+                    <div class="mock-line w-40"></div>
+                  </div>
+                  <div class="mock-tile">
+                    <div class="mock-img-box alt"></div>
+                    <div class="mock-line w-70"></div>
+                    <div class="mock-line w-40"></div>
+                  </div>
+                  <div class="mock-tile">
+                    <div class="mock-img-box alt2"></div>
+                    <div class="mock-line w-70"></div>
+                    <div class="mock-line w-40"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono project-num">01</span>
+                <span class="project-cat">Full-Stack Web App</span>
+              </div>
+              <h3>PawMatch — Platform Adopsi Hewan</h3>
+              <p>
+                Aplikasi web adopsi hewan yang memudahkan pengguna mencari hewan peliharaan, menyimpan daftar favorit,
+                dan mengajukan adopsi secara daring. Dilengkapi fitur login Google, reset kata sandi berbasis OTP email,
+                serta dashboard admin terintegrasi.
+              </p>
+              <ul class="project-highlights">
+                <li>Autentikasi Google OAuth &amp; OTP Email</li>
+                <li>Sistem pencarian, favorit &amp; pengajuan adopsi</li>
+                <li>Dashboard admin berbasis PHP PDO &amp; MySQL</li>
+              </ul>
+              <div class="tag-list">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Bootstrap</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/elvirdaa/pawmatch" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                  <span>Source Code di GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Klinik Gigi (Basis Data) -->
+          <article class="project-card spotlight-card reveal" data-tags="TypeScript MySQL BasisData">
+            <div class="project-preview preview-clinic" aria-hidden="true">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url mono">klinik-gigi.ts</span>
+              </div>
+              <div class="mock-canvas">
+                <div class="mock-header">
+                  <span class="mock-logo">Klinik Gigi DB</span>
+                  <span class="mock-pill">TypeScript</span>
+                </div>
+                <div class="clinic-rows">
+                  <div class="clinic-row"><span class="c-dot"></span><span class="c-bar w-60"></span><span class="c-tag">Pasien</span></div>
+                  <div class="clinic-row"><span class="c-dot alt"></span><span class="c-bar w-80"></span><span class="c-tag">Jadwal</span></div>
+                  <div class="clinic-row"><span class="c-dot alt2"></span><span class="c-bar w-50"></span><span class="c-tag">Rekam Medis</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono project-num">02</span>
+                <span class="project-cat">Database &amp; Web App</span>
+              </div>
+              <h3>Sistem Basis Data Klinik Gigi</h3>
+              <p>
+                Proyek Akhir mata kuliah Basis Data berupa aplikasi manajemen klinik gigi untuk mengelola data pasien,
+                jadwal perawatan, dan pencatatan basis data terstruktur menggunakan TypeScript.
+              </p>
+              <ul class="project-highlights">
+                <li>Manajemen data pasien, dokter &amp; jadwal klinik</li>
+                <li>Arsitektur berbasis TypeScript yang terstruktur</li>
+                <li>Proyek Akhir Mata Kuliah Basis Data UNESA</li>
+              </ul>
+              <div class="tag-list">
+                <span>TypeScript</span>
+                <span>Basis Data</span>
+                <span>SQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/elvirdaa/Projek-Akhir-Basis-Data-Klinik-Gigi" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                  <span>Source Code di GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Flappy Bird (Python PBO) -->
+          <article class="project-card spotlight-card reveal" data-tags="Python OOP">
+            <div class="project-preview preview-flappy" aria-hidden="true">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url mono">flappy_bird.py</span>
+              </div>
+              <div class="mock-canvas flappy-canvas">
+                <div class="flappy-pipe top"></div>
+                <div class="flappy-pipe bottom"></div>
+                <div class="flappy-bird"></div>
+                <span class="flappy-score mono">SCORE 12</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono project-num">03</span>
+                <span class="project-cat">Python OOP Game</span>
+              </div>
+              <h3>Flappy Bird — Python PBO</h3>
+              <p>
+                Implementasi game klasik Flappy Bird menggunakan Python dengan penerapan paradigma Pemrograman
+                Berorientasi Objek (class, objek, enkapsulasi, dan loop permainan interaktif).
+              </p>
+              <ul class="project-highlights">
+                <li>Dibangun dengan prinsip OOP (Pemrograman Berorientasi Objek)</li>
+                <li>Deteksi tabrakan, gravitasi &amp; sistem skor</li>
+                <li>Proyek Mata Kuliah PBO TI-A UNESA</li>
+              </ul>
+              <div class="tag-list">
+                <span>Python</span>
+                <span>OOP / PBO</span>
+                <span>Game Dev</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/elvirdaa/Project-PBO_Elvirda-Adristi-Putri-Winandy_119_TI-A_Flappy-Bird" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                  <span>Source Code di GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Pernikahan -->
+          <article class="project-card spotlight-card reveal" data-tags="HTML CSS JavaScript">
+            <div class="project-preview preview-wedding" aria-hidden="true">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url mono">website-pernikahan.html</span>
+              </div>
+              <div class="mock-canvas wedding-canvas">
+                <div class="wedding-arch">
+                  <span class="wedding-badge">THE WEDDING</span>
+                  <span class="wedding-title">Website Pernikahan</span>
+                  <div class="wedding-bars">
+                    <span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono project-num">04</span>
+                <span class="project-cat">Frontend Web Project</span>
+              </div>
+              <h3>Website Bertema Pernikahan</h3>
+              <p>
+                Proyek mata kuliah Pemrograman Berbasis Platform (PBP) yang dirancang dengan arsitektur kode bersih —
+                memisahkan struktur HTML semantik, styling CSS yang rapi, dan interaktivitas JavaScript secara modular.
+              </p>
+              <ul class="project-highlights">
+                <li>Struktur HTML, CSS &amp; JavaScript terpisah rapi</li>
+                <li>Tampilan elegan &amp; responsif lintas perangkat</li>
+                <li>Proyek Akademik TI-A UNESA</li>
+              </ul>
+              <div class="tag-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/elvirdaa/Project-PBP_Elvirda-Adristi-Putri-Winandy_119_TI-A_Pernikahan" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                  <span>Source Code di GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Pernikahan Digital -->
+          <article class="project-card spotlight-card reveal" data-tags="HTML CSS JavaScript">
+            <div class="project-preview preview-digital-wedding" aria-hidden="true">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url mono">pernikahan-digital.app</span>
+              </div>
+              <div class="mock-canvas wedding-canvas">
+                <div class="wedding-arch digital">
+                  <span class="wedding-badge">E-INVITATION</span>
+                  <span class="wedding-title">Pernikahan Digital</span>
+                  <div class="wedding-bars">
+                    <span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono project-num">05</span>
+                <span class="project-cat">Digital Invitation Web</span>
+              </div>
+              <h3>Undangan Pernikahan Digital</h3>
+              <p>
+                Pengembangan lanjutan website undangan pernikahan digital interaktif untuk mata kuliah Pemrograman
+                Berbasis Platform (PBP) dengan fokus pada pengalaman tamu undangan di perangkat mobile dan desktop.
+              </p>
+              <ul class="project-highlights">
+                <li>Format undangan digital modern &amp; ramah mobile</li>
+                <li>Navigasi acara, galeri &amp; detail lokasi terstruktur</li>
+                <li>Proyek Mata Kuliah PBP TI-A UNESA</li>
+              </ul>
+              <div class="tag-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/elvirdaa/Project-PBP_Elvirda-Adristi-Putri-Winandy_119_TI-A_Pernikahan-Digital" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                  <span>Source Code di GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: ELVIRDA-CODE (PBO) -->
+          <article class="project-card spotlight-card reveal" data-tags="Python OOP">
+            <div class="project-preview preview-code" aria-hidden="true">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url mono">ELVIRDA-CODE / PBO</span>
+              </div>
+              <div class="mock-canvas code-canvas mono">
+                <div><span class="ck">class</span> <span class="cn">Mahasiswa</span>:</div>
+                <div class="ci"><span class="ck">def</span> <span class="cf">__init__</span>(self, nama):</div>
+                <div class="ci2">self.nama = <span class="cs">"Elvirda"</span></div>
+                <div class="ci"><span class="ck">def</span> <span class="cf">belajar_oop</span>(self): ...</div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono project-num">06</span>
+                <span class="project-cat">OOP Repository</span>
+              </div>
+              <h3>ELVIRDA-CODE — Pemrograman Berorientasi Objek</h3>
+              <p>
+                Repositori kode sumber dan kumpulan latihan implementasi Pemrograman Berorientasi Objek (PBO),
+                mencakup konsep class, inheritance, polymorphism, dan enkapsulasi.
+              </p>
+              <ul class="project-highlights">
+                <li>Dokumentasi praktik &amp; modul mata kuliah PBO</li>
+                <li>Penerapan konsep OOP secara terstruktur</li>
+                <li>Arsip pembelajaran pemrograman di GitHub</li>
+              </ul>
+              <div class="tag-list">
+                <span>OOP / PBO</span>
+                <span>Python</span>
+                <span>Clean Code</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/elvirdaa/ELVIRDA-CODE" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                  <span>Source Code di GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESTASI & SERTIFIKAT -->
+    <section id="prestasi" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label mono">PRESTASI &amp; SERTIFIKAT</span>
+          <h2 class="section-title">Pencapaian &amp; pengembangan diri</h2>
+          <p class="section-sub">Rekam jejak olimpiade, mahasiswa berprestasi, kejuaraan bola voli, serta sertifikasi &amp; workshop resmi.</p>
+        </div>
+
+        <!-- Prestasi Kompetisi -->
+        <div class="awards-block">
+          <h3 class="sub-heading reveal">
+            Prestasi &amp; Penghargaan
+          </h3>
+          <div class="awards-grid-full">
+            <article class="award-card award-featured spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge gold">Medali Emas • Predikat A+</span>
+                <span class="mono award-year">Jan 2026 • Nasional</span>
+              </div>
+              <h4>Olimpiade Matematika — Pekan Sains &amp; Olimpiade Nasional (PESONA) 2026</h4>
+              <p>Peraih Medali Emas jenjang Perguruan Tinggi bidang Matematika oleh Yayasan Prestasi Maju Indonesia (PRESMANESIA), Yogyakarta.</p>
+              <button type="button" class="cert-trigger-btn" data-cert-src="assets/sertifikat-pesona-2026.jpg" data-cert-title="Piagam Penghargaan Medali Emas — PESONA 2026 (Matematika, Predikat A+)">
+                <span>Lihat Piagam</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </article>
+
+            <article class="award-card award-featured-silver spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge silver">Peringkat 2 • Mahasiswa Berprestasi</span>
+                <span class="mono award-year">Feb 2026 • Regional</span>
+              </div>
+              <h4>Mahasiswa Berprestasi Tingkat Perguruan Tinggi — KOPMEN PRIMPOLRES Madiun</h4>
+              <p>Peringkat 2 Mahasiswa Berprestasi Tahun Akademik 2025/2026 antar Putra–Putri Anggota KOPMEN PRIMPOLRES Madiun.</p>
+              <button type="button" class="cert-trigger-btn cert-trigger-neutral" data-cert-src="assets/cert-kopmen-2026.jpg" data-cert-title="Piagam Penghargaan Peringkat 2 Mahasiswa Berprestasi — KOPMEN PRIMPOLRES Madiun (2026)">
+                <span>Lihat Piagam</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </article>
+
+            <article class="award-card spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge gold">Juara 1</span>
+                <span class="mono award-year">Jul 2024</span>
+              </div>
+              <h4>Bupati Cup Bola Voli Antar Kecamatan</h4>
+              <p>Juara 1 Tim Putri Kecamatan Wungu se-Kabupaten Madiun (Disparpora &amp; PBVSI).</p>
+              <button type="button" class="cert-trigger-btn" data-cert-src="assets/cert-voli-bupati-cup-2024.jpg" data-cert-title="Piagam Juara 1 Bupati Cup Bola Voli Antar Kecamatan se-Kabupaten Madiun (2024)">
+                <span>Lihat Piagam</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </article>
+
+            <article class="award-card spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge gold">Juara 1</span>
+                <span class="mono award-year">Mar 2024</span>
+              </div>
+              <h4>Kejuaraan Bola Voli Antar Klub U17</h4>
+              <p>Juara 1 kategori U17 se-Kabupaten Madiun bersama Klub Retno Dumilah (PBVSI).</p>
+              <button type="button" class="cert-trigger-btn" data-cert-src="assets/cert-voli-u17-2024.jpg" data-cert-title="Piagam Juara 1 Kejuaraan Bola Voli Antar Klub U17 se-Kabupaten Madiun (2024)">
+                <span>Lihat Piagam</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </article>
+
+            <article class="award-card spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge silver">Juara 2</span>
+                <span class="mono award-year">Okt 2024</span>
+              </div>
+              <h4>Kejuaraan Bola Voli Antar Club se-Kota Madiun</h4>
+              <p>Juara 2 Putri bersama PBV Manggala (PBVSI Kota Madiun).</p>
+              <button type="button" class="cert-trigger-btn cert-trigger-neutral" data-cert-src="assets/cert-voli-kota-madiun-2024.jpg" data-cert-title="Sertifikat Juara 2 Putri Kejuaraan Bola Voli Antar Club se-Kota Madiun (2024)">
+                <span>Lihat Piagam</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </article>
+
+            <article class="award-card spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge gold">Juara 1</span>
+                <span class="mono award-year">2024</span>
+              </div>
+              <h4>SMA Putri Smasa Volley Cup 2.0</h4>
+              <p>Juara 1 kategori SMA Putri pada ajang Smasa Volley Cup 2.0.</p>
+            </article>
+
+            <article class="award-card spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge silver">Juara 2</span>
+                <span class="mono award-year">Jul 2023</span>
+              </div>
+              <h4>Kejurda Bola Voli Antar Kecamatan</h4>
+              <p>Juara 2 Kejuaraan Daerah se-Kabupaten Madiun bersama Kecamatan Wungu (PBVSI).</p>
+              <button type="button" class="cert-trigger-btn cert-trigger-neutral" data-cert-src="assets/cert-voli-kejurda-kecamatan-2023.jpg" data-cert-title="Piagam Juara 2 Kejurda Bola Voli Antar Kecamatan se-Kabupaten Madiun (2023)">
+                <span>Lihat Piagam</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </article>
+
+            <article class="award-card spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge gold">Juara 1</span>
+                <span class="mono award-year">Feb 2023</span>
+              </div>
+              <h4>Kejurda Bola Voli Antar Pelajar</h4>
+              <p>Juara 1 Kejuaraan Daerah Bola Voli Antar Pelajar se-Kabupaten Madiun (PBVSI).</p>
+              <button type="button" class="cert-trigger-btn" data-cert-src="assets/cert-voli-kejurda-pelajar-2023.jpg" data-cert-title="Piagam Juara 1 Kejurda Bola Voli Antar Pelajar se-Kabupaten Madiun (2023)">
+                <span>Lihat Piagam</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </article>
+
+            <article class="award-card spotlight-card reveal">
+              <div class="award-top">
+                <span class="award-badge academic">Akademik</span>
+                <span class="mono award-year">2023 &amp; 2024</span>
+              </div>
+              <h4>KSN Bidang Matematika</h4>
+              <p>Perwakilan sekolah pada Kompetisi Sains Nasional (KSN) bidang Matematika.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Galeri Sertifikat & Workshop -->
+        <div class="certs-block" id="sertifikat">
+          <div class="certs-head-row reveal">
+            <h3 class="sub-heading">
+              Galeri Sertifikat &amp; Piagam <span class="mono cert-count">(18)</span>
+            </h3>
+            <div class="filter-bar cert-filter-bar" role="group" aria-label="Filter kategori sertifikat">
+              <button type="button" class="filter-btn active" data-cert-filter="all">Semua</button>
+              <button type="button" class="filter-btn" data-cert-filter="teknologi">Teknologi &amp; AI</button>
+              <button type="button" class="filter-btn" data-cert-filter="prestasi">Prestasi</button>
+              <button type="button" class="filter-btn" data-cert-filter="olahraga">Olahraga Voli</button>
+              <button type="button" class="filter-btn" data-cert-filter="kampus">Kampus &amp; Workshop</button>
+            </div>
+          </div>
+
+          <div class="cert-gallery">
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="teknologi">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-gemini-2026.jpg" data-cert-title="Pengajar Tersertifikasi Gemini — Google for Education (2026–2029)" aria-label="Perbesar Sertifikat Pengajar Tersertifikasi Gemini">
+                <img src="assets/cert-gemini-2026.jpg" alt="Sertifikat Pengajar Tersertifikasi Gemini Google for Education" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill tech">Teknologi &amp; AI</span>
+                  <span class="mono award-year">Sep 2026</span>
+                </div>
+                <h4>Pengajar Tersertifikasi Gemini</h4>
+                <p>Google for Education • Kompetensi AI Google di Pendidikan Tinggi (Berlaku s/d 2029)</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="teknologi">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-myskill-data-query-2026.jpg" data-cert-title="MySkill — Python for Data Analysis: Data Query (Desember 2026)" aria-label="Perbesar Sertifikat MySkill Data Query">
+                <img src="assets/cert-myskill-data-query-2026.jpg" alt="Sertifikat MySkill Python for Data Analysis Data Query" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill tech">Teknologi &amp; AI</span>
+                  <span class="mono award-year">Des 2026</span>
+                </div>
+                <h4>Python for Data Analysis: Data Query</h4>
+                <p>MySkill E-learning • ID: MS-20261228-3i2gC7ow01nWWXZndoCF</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="teknologi">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-myskill-data-import-2026.jpg" data-cert-title="MySkill — Python for Data Analysis: Data Import (Desember 2026)" aria-label="Perbesar Sertifikat MySkill Data Import">
+                <img src="assets/cert-myskill-data-import-2026.jpg" alt="Sertifikat MySkill Python for Data Analysis Data Import" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill tech">Teknologi &amp; AI</span>
+                  <span class="mono award-year">Des 2026</span>
+                </div>
+                <h4>Python for Data Analysis: Data Import</h4>
+                <p>MySkill E-learning • ID: MS-20261228-KKwD8ZXRVy89eTVJ7Pae</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="prestasi">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/sertifikat-pesona-2026.jpg" data-cert-title="Piagam Medali Emas PESONA 2026 — Bidang Matematika (Predikat A+)" aria-label="Perbesar Piagam PESONA 2026">
+                <img src="assets/sertifikat-pesona-2026.jpg" alt="Piagam Medali Emas PESONA 2026 Matematika" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Piagam</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill gold">Medali Emas</span>
+                  <span class="mono award-year">Jan 2026</span>
+                </div>
+                <h4>PESONA 2026 — Olimpiade Matematika (A+)</h4>
+                <p>Yayasan Prestasi Maju Indonesia (PRESMANESIA) • Tingkat Nasional</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="prestasi">
+              <button type="button" class="cert-thumb-btn cert-thumb-contain" data-cert-src="assets/cert-kopmen-2026.jpg" data-cert-title="Piagam Peringkat 2 Mahasiswa Berprestasi — KOPMEN PRIMPOLRES Madiun (2026)" aria-label="Perbesar Piagam KOPMEN PRIMPOLRES Madiun">
+                <img src="assets/cert-kopmen-2026.jpg" alt="Piagam Peringkat 2 Mahasiswa Berprestasi KOPMEN PRIMPOLRES Madiun" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Piagam</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill gold">Peringkat 2</span>
+                  <span class="mono award-year">Feb 2026</span>
+                </div>
+                <h4>Mahasiswa Berprestasi Tingkat PT</h4>
+                <p>KOPMEN PRIMPOLRES Madiun • Tahun Akademik 2025/2026</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="teknologi">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-hour-of-code.jpg" data-cert-title="Certificate of Completion — The Hour of Code (KodeKiddo)" aria-label="Perbesar Sertifikat The Hour of Code">
+                <img src="assets/cert-hour-of-code.jpg" alt="Sertifikat The Hour of Code KodeKiddo" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill tech">Teknologi &amp; AI</span>
+                  <span class="mono award-year">CS Basics</span>
+                </div>
+                <h4>The Hour of Code — Computer Science</h4>
+                <p>KodeKiddo • Certificate of Completion Basic Concepts of Computer Science</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="kampus">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-tqq-2026.jpg" data-cert-title="Sertifikat Ta’limul Qiro’atil Qur’an (TQQ) Akbar UNESA 2026" aria-label="Perbesar Sertifikat TQQ Akbar UNESA 2026">
+                <img src="assets/cert-tqq-2026.jpg" alt="Sertifikat TQQ Akbar UNESA 2026" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill">Kampus</span>
+                  <span class="mono award-year">Mei 2026</span>
+                </div>
+                <h4>Ta’limul Qiro’atil Qur’an (TQQ) Akbar</h4>
+                <p>UKKI Universitas Negeri Surabaya • Periode Februari – Mei 2026</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="kampus">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-perpus-muter-2026.jpg" data-cert-title="Sertifikat Webinar Perpus Muter Kampus #14 — UPT Perpustakaan & FT UNESA (2026)" aria-label="Perbesar Sertifikat Perpus Muter Kampus 14">
+                <img src="assets/cert-perpus-muter-2026.jpg" alt="Sertifikat Webinar Perpus Muter Kampus #14 UNESA" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill">Webinar</span>
+                  <span class="mono award-year">Apr 2026</span>
+                </div>
+                <h4>Webinar Perpus Muter Kampus #14</h4>
+                <p>UPT Perpustakaan &amp; Fakultas Teknik UNESA</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="kampus">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-bahasa-isyarat-2026.jpg" data-cert-title="Sertifikat Webinar Bahasa Isyarat — IMAGE UNESA (2026)" aria-label="Perbesar Sertifikat Webinar Bahasa Isyarat">
+                <img src="assets/cert-bahasa-isyarat-2026.jpg" alt="Sertifikat Webinar Bahasa Isyarat IMAGE UNESA" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill">Webinar</span>
+                  <span class="mono award-year">Apr 2026</span>
+                </div>
+                <h4>Webinar Bahasa Isyarat</h4>
+                <p>IMAGE Universitas Negeri Surabaya</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="kampus">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-ameliorer-2025.jpg" data-cert-title="Sertifikat Ameliorer 2025 — Fakultas Teknik UNESA" aria-label="Perbesar Sertifikat Ameliorer 2025">
+                <img src="assets/cert-ameliorer-2025.jpg" alt="Sertifikat Ameliorer 2025 Fakultas Teknik UNESA" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill">Kampus</span>
+                  <span class="mono award-year">Des 2025</span>
+                </div>
+                <h4>Ameliorer Informatika 2025</h4>
+                <p>Himpunan Mahasiswa Prodi TI, SI &amp; PTI Fakultas Teknik UNESA</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="kampus">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-lkmm-2025.jpg" data-cert-title="Sertifikat LKMM Pra-TD Informatika 2025 — Fakultas Teknik UNESA" aria-label="Perbesar Sertifikat LKMM Pra-TD 2025">
+                <img src="assets/cert-lkmm-2025.jpg" alt="Sertifikat LKMM Pra-TD Informatika 2025 UNESA" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill">Pelatihan</span>
+                  <span class="mono award-year">Nov 2025</span>
+                </div>
+                <h4>LKMM Pra-TD Informatika 2025</h4>
+                <p>Fakultas Teknik UNESA • Pengembangan Potensi Mahasiswa Informatika</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="kampus">
+              <button type="button" class="cert-thumb-btn cert-thumb-contain" data-cert-src="assets/cert-upt-perpus-2025.jpg" data-cert-title="E-Sertifikat Bimbingan Pemanfaatan Perpustakaan — UPT Perpustakaan UNESA (2025)" aria-label="Perbesar E-Sertifikat UPT Perpustakaan UNESA">
+                <img src="assets/cert-upt-perpus-2025.jpg" alt="E-Sertifikat Bimbingan Pemanfaatan Perpustakaan UNESA" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill">Kampus</span>
+                  <span class="mono award-year">Nov 2025</span>
+                </div>
+                <h4>Bimbingan Pemanfaatan Perpustakaan</h4>
+                <p>UPT Perpustakaan Universitas Negeri Surabaya</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="kampus">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-pkkmb-2025.jpg" data-cert-title="Sertifikat PKKMB UNESA 2025 — Glory Education" aria-label="Perbesar Sertifikat PKKMB UNESA 2025">
+                <img src="assets/cert-pkkmb-2025.jpg" alt="Sertifikat PKKMB Universitas Negeri Surabaya 2025" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Sertifikat</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill">Kampus</span>
+                  <span class="mono award-year">Agu 2025</span>
+                </div>
+                <h4>PKKMB Universitas Negeri Surabaya</h4>
+                <p>Pengenalan Kehidupan Kampus bagi Mahasiswa Baru TA 2025/2026</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="olahraga">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-voli-kota-madiun-2024.jpg" data-cert-title="Sertifikat Juara 2 Putri Kejuaraan Bola Voli Antar Club se-Kota Madiun (2024)" aria-label="Perbesar Sertifikat Voli Antar Club Kota Madiun">
+                <img src="assets/cert-voli-kota-madiun-2024.jpg" alt="Sertifikat Juara 2 Putri Bola Voli Antar Club se-Kota Madiun" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Piagam</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill gold">Olahraga • Juara 2</span>
+                  <span class="mono award-year">Okt 2024</span>
+                </div>
+                <h4>Voli Antar Club se-Kota Madiun</h4>
+                <p>PBVSI Kota Madiun • PBV Manggala (Juara 2 Putri)</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="olahraga">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-voli-bupati-cup-2024.jpg" data-cert-title="Piagam Juara 1 Bupati Cup Bola Voli Antar Kecamatan se-Kabupaten Madiun (2024)" aria-label="Perbesar Piagam Bupati Cup 2024">
+                <img src="assets/cert-voli-bupati-cup-2024.jpg" alt="Piagam Juara 1 Bupati Cup Bola Voli Kabupaten Madiun 2024" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Piagam</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill gold">Olahraga • Juara 1</span>
+                  <span class="mono award-year">Jul 2024</span>
+                </div>
+                <h4>Bupati Cup Bola Voli Antar Kecamatan</h4>
+                <p>Disparpora &amp; PBVSI Kabupaten Madiun • Tim Putri Kec. Wungu</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="olahraga">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-voli-u17-2024.jpg" data-cert-title="Piagam Juara 1 Kejuaraan Bola Voli Antar Klub U17 se-Kabupaten Madiun (2024)" aria-label="Perbesar Piagam Voli Antar Klub U17 2024">
+                <img src="assets/cert-voli-u17-2024.jpg" alt="Piagam Juara 1 Bola Voli Antar Klub U17 Kabupaten Madiun 2024" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Piagam</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill gold">Olahraga • Juara 1</span>
+                  <span class="mono award-year">Mar 2024</span>
+                </div>
+                <h4>Voli Antar Klub U17 Kab. Madiun</h4>
+                <p>PBVSI Kabupaten Madiun • Klub Retno Dumilah</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="olahraga">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-voli-kejurda-kecamatan-2023.jpg" data-cert-title="Piagam Juara 2 Kejurda Bola Voli Antar Kecamatan se-Kabupaten Madiun (2023)" aria-label="Perbesar Piagam Kejurda Kecamatan 2023">
+                <img src="assets/cert-voli-kejurda-kecamatan-2023.jpg" alt="Piagam Juara 2 Kejurda Bola Voli Antar Kecamatan 2023" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Piagam</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill gold">Olahraga • Juara 2</span>
+                  <span class="mono award-year">Jul 2023</span>
+                </div>
+                <h4>Kejurda Voli Antar Kecamatan 2023</h4>
+                <p>PBVSI Kabupaten Madiun • Kecamatan Wungu</p>
+              </div>
+            </article>
+
+            <article class="cert-gallery-card spotlight-card reveal" data-cert-cat="olahraga">
+              <button type="button" class="cert-thumb-btn" data-cert-src="assets/cert-voli-kejurda-pelajar-2023.jpg" data-cert-title="Piagam Juara 1 Kejurda Bola Voli Antar Pelajar se-Kabupaten Madiun (2023)" aria-label="Perbesar Piagam Kejurda Pelajar 2023">
+                <img src="assets/cert-voli-kejurda-pelajar-2023.jpg" alt="Piagam Juara 1 Kejurda Bola Voli Antar Pelajar 2023" class="cert-thumb-img">
+                <span class="cert-thumb-overlay">Perbesar Piagam</span>
+              </button>
+              <div class="cert-gallery-body">
+                <div class="cert-gallery-meta">
+                  <span class="cert-cat-pill gold">Olahraga • Juara 1</span>
+                  <span class="mono award-year">Feb 2023</span>
+                </div>
+                <h4>Kejurda Voli Antar Pelajar 2023</h4>
+                <p>PBVSI Kabupaten Madiun • GOR Pangeran Timur Mejayan</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK SECTION -->
+    <section id="kontak" class="section contact-section">
+      <div class="container">
+        <div class="contact-card spotlight-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <span class="section-label mono">KONTAK</span>
+          <h2 class="contact-title">Mari terhubung &amp; berkolaborasi</h2>
+          <p class="contact-desc">
+            Tertarik untuk berdiskusi mengenai proyek web, analisis data, peluang magang, atau sekadar menyapa?
+            Jangan ragu untuk menghubungi saya!
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:elvirdaa@gmail.com" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Kirim Email</span>
+            </a>
+            <button type="button" class="btn btn-secondary copy-email-btn" data-email="elvirdaa@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span>Salin elvirdaa@gmail.com</span>
+            </button>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://github.com/elvirdaa" target="_blank" rel="noopener" class="contact-chip">
+              <span>GitHub</span>
+              <span class="mono">@elvirdaa ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/elvirda-adristi-putri-winandy-5218a7388/" target="_blank" rel="noopener" class="contact-chip">
+              <span>LinkedIn</span>
+              <span class="mono">Elvirda Adristi ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-clean">
+      <div class="footer-left">
+        <span class="footer-name">Elvirda Adristi Putri Winandy</span>
+        <p>© 2026 • Teknik Informatika, Universitas Negeri Surabaya</p>
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/elvirdaa" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/elvirda-adristi-putri-winandy-5218a7388/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:elvirdaa@gmail.com">Email</a>
+        <a href="#beranda" class="back-top mono">↑ Atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="lightbox" id="certLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-head">
+        <div>
+          <span class="mono lightbox-counter" id="lightboxCounter">1 / 18</span>
+          <h3 id="lightboxTitle">Piagam Penghargaan</h3>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="icon-btn" id="lightboxPrev" aria-label="Sertifikat sebelumnya" title="Sebelumnya (←)">←</button>
+          <button type="button" class="icon-btn" id="lightboxNext" aria-label="Sertifikat berikutnya" title="Berikutnya (→)">→</button>
+          <button type="button" class="icon-btn" data-close-lightbox aria-label="Tutup pratinjau piagam" title="Tutup (Esc)">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="Pratinjau Sertifikat">
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Email berhasil disalin!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
