@@ -105,8 +105,8 @@
       'Fokus: Web Development, Python for Data Analysis & AI Education.'
     ],
     skills: [
-      'Web: HTML5, CSS3, JavaScript, TypeScript, Bootstrap, PHP (PDO)',
-      'Data & AI: Python, MySQL, MariaDB, Octave, Gemini Certified Educator'
+      'Web: HTML5, CSS3, JavaScript, TypeScript, Node.js, Bootstrap, PHP (PDO)',
+      'Programming & Data: Python, Java, OOP/PBO, MySQL, MariaDB, SQL, Octave, Git & Gemini AI'
     ],
     awards: [
       'Medali Emas PESONA 2026 Matematika (Predikat A+, Nasional)',
