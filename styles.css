@@ -16,8 +16,8 @@
   --card-hover: #ffffff;
   --border: rgba(11, 15, 26, 0.09);
   --border-strong: rgba(11, 15, 26, 0.16);
-  --nav-bg: rgba(11, 15, 26, 0.84);
-  --nav-text: #f8fafc;
+  --nav-bg: rgba(244, 246, 250, 0.86);
+  --nav-text: #0b0f1a;
   --text: #0b0f1a;
   --text-muted: #4b5563;
   --text-dim: #6b7280;
@@ -302,26 +302,26 @@ body:hover .cursor-aura {
   border-radius: 999px;
   background: var(--nav-bg);
   color: var(--nav-text);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid var(--border-strong);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+  box-shadow: var(--shadow);
 }
 
 .navbar .nav-link {
-  color: rgba(248, 250, 252, 0.72);
+  color: var(--text-muted);
 }
 
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.12);
+  color: var(--text);
+  background: var(--accent-soft);
 }
 
 .navbar .icon-btn {
-  border-color: rgba(255, 255, 255, 0.16);
-  background: rgba(255, 255, 255, 0.08);
-  color: #f8fafc;
+  border-color: var(--border-strong);
+  background: var(--card);
+  color: var(--text);
 }
 
 .brand {
@@ -379,7 +379,7 @@ body:hover .cursor-aura {
 }
 
 /* =========================================================
-   HIGH-CONTRAST OBSIDIAN HERO (DARK STAGE -> BRIGHT BODY)
+   UNIFIED STUDIO HERO (ADAPTS SEAMLESSLY TO DARK & LIGHT)
    ========================================================= */
 .studio-hero {
   position: relative;
@@ -389,85 +389,35 @@ body:hover .cursor-aura {
   align-items: center;
   overflow: hidden;
   background:
-    radial-gradient(ellipse 65% 55% at 15% 20%, rgba(79, 70, 229, 0.24), transparent 70%),
-    radial-gradient(ellipse 55% 50% at 85% 75%, rgba(217, 119, 6, 0.16), transparent 70%),
-    #0b0f1a;
-  color: #f8fafc;
+    radial-gradient(ellipse 65% 55% at 15% 20%, var(--accent-soft), transparent 70%),
+    radial-gradient(ellipse 55% 50% at 85% 75%, rgba(217, 119, 6, 0.1), transparent 70%),
+    var(--bg);
+  color: var(--text);
 }
 
 .studio-hero .hero-eyebrow {
-  color: #fbbf24;
-}
-
-.studio-hero .ed-title {
-  color: #ffffff;
+  color: var(--accent-2);
 }
 
 .studio-hero .serif-italic {
-  background: linear-gradient(120deg, #a5b4fc 0%, #fbbf24 100%);
+  background: linear-gradient(120deg, var(--accent-1) 0%, var(--accent-2) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-.studio-hero .hero-desc {
-  color: rgba(226, 232, 240, 0.8);
-}
-
-.studio-hero .hero-desc strong {
-  color: #ffffff;
-}
-
-.studio-hero .btn-ink {
-  background: #ffffff;
-  color: #0b0f1a;
-  border-color: #ffffff;
-  box-shadow: 0 12px 28px rgba(255, 255, 255, 0.14);
-}
-
-.studio-hero .btn-secondary {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.22);
-  color: #f8fafc;
-}
-
-.studio-hero .btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.16);
-  border-color: rgba(251, 191, 36, 0.55);
-}
-
-.studio-hero .hero-meta-links,
-.studio-hero .meta-email-btn {
-  color: rgba(203, 213, 225, 0.78);
-}
-
-.studio-hero .hero-meta-links a:hover,
-.studio-hero .meta-email-btn:hover {
-  color: #fbbf24;
-}
-
-.studio-hero .hero-halo {
-  border-color: rgba(251, 191, 36, 0.4);
-  background: rgba(129, 140, 248, 0.12);
-}
-
-.studio-hero .hero-arch-card {
-  border-color: rgba(255, 255, 255, 0.22);
-  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.55);
-}
-
 .marquee-clean {
-  background: #131929;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--bg-elev);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .marquee-clean .marquee-items {
-  color: rgba(248, 250, 252, 0.82);
+  color: var(--text-muted);
 }
 
 .marquee-clean .sep {
-  color: #fbbf24;
+  color: var(--accent-2);
 }
 
 .studio-inner {
@@ -3510,38 +3460,26 @@ body:hover .cursor-aura {
   text-align: center;
   padding: clamp(36px, 6vw, 68px) clamp(24px, 5vw, 48px);
   background:
-    radial-gradient(ellipse 60% 55% at 50% 0%, rgba(79, 70, 229, 0.26), transparent 70%),
-    #0b0f1a;
-  color: #f8fafc;
-  border-color: rgba(255, 255, 255, 0.12);
+    radial-gradient(ellipse 60% 55% at 50% 0%, var(--accent-soft), transparent 70%),
+    var(--card);
+  color: var(--text);
+  border-color: var(--border-strong);
 }
 
 .contact-card .section-label {
-  color: #fbbf24;
+  color: var(--accent-2);
 }
 
 .contact-card .contact-title {
-  color: #ffffff;
+  color: var(--text);
 }
 
 .contact-card .contact-desc {
-  color: rgba(226, 232, 240, 0.78);
-}
-
-.contact-card .btn-secondary {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.2);
-  color: #ffffff;
-}
-
-.contact-card .contact-chip {
-  background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 255, 255, 0.14);
-  color: #f8fafc;
+  color: var(--text-muted);
 }
 
 .contact-card .contact-chip span:last-child {
-  color: #fbbf24;
+  color: var(--accent-2);
 }
 
 .contact-glow {
