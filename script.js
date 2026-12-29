@@ -178,11 +178,10 @@
 
     const drawWaves = (t) => {
       wCtx.clearRect(0, 0, ww, wh);
-      const isDark = root.dataset.theme === 'dark';
       const lines = [
-        { amp: 34, freq: 0.0042, speed: 0.0009, yOff: 0.42, color: isDark ? 'rgba(129, 140, 248, 0.24)' : 'rgba(67, 56, 202, 0.14)' },
-        { amp: 26, freq: 0.0056, speed: -0.0007, yOff: 0.56, color: isDark ? 'rgba(251, 191, 36, 0.20)' : 'rgba(217, 119, 6, 0.14)' },
-        { amp: 42, freq: 0.0034, speed: 0.0006, yOff: 0.68, color: isDark ? 'rgba(45, 212, 191, 0.16)' : 'rgba(13, 148, 136, 0.12)' }
+        { amp: 34, freq: 0.0042, speed: 0.0009, yOff: 0.42, color: 'rgba(129, 140, 248, 0.26)' },
+        { amp: 26, freq: 0.0056, speed: -0.0007, yOff: 0.56, color: 'rgba(251, 191, 36, 0.22)' },
+        { amp: 42, freq: 0.0034, speed: 0.0006, yOff: 0.68, color: 'rgba(45, 212, 191, 0.16)' }
       ];
 
       lines.forEach((l, idx) => {
@@ -257,7 +256,7 @@
   /* 1. Theme (Light Default / Dark Toggle) Persistence */
   const themeToggle = document.getElementById('themeToggle');
   try {
-    const savedTheme = localStorage.getItem('elvirda-theme-v4');
+    const savedTheme = localStorage.getItem('elvirda-theme-v5');
     if (savedTheme === 'light' || savedTheme === 'dark') {
       root.dataset.theme = savedTheme;
     }
@@ -266,7 +265,7 @@
   themeToggle?.addEventListener('click', () => {
     const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
     root.dataset.theme = next;
-    try { localStorage.setItem('elvirda-theme-v4', next); } catch (_) {}
+    try { localStorage.setItem('elvirda-theme-v5', next); } catch (_) {}
   });
 
   /* 2. Accent Color Picker Persistence */
