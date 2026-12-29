@@ -106,7 +106,7 @@
     ],
     skills: [
       'Web: HTML5, CSS3, JavaScript, TypeScript, Node.js, Bootstrap, PHP (PDO)',
-      'Programming & Data: Python, Java, OOP/PBO, MySQL, MariaDB, SQL, Octave, Git & Gemini AI'
+      'Programming & Data: Python, Java, C++, OOP/PBO, MySQL, MariaDB, SQL, Octave, Git & Gemini AI'
     ],
     awards: [
       'Medali Emas PESONA 2026 Matematika (Predikat A+, Nasional)',
